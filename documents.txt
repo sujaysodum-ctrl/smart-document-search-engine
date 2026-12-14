@@ -1,0 +1,5 @@
+An inverted index maps terms to the documents that contain them.
+An LRU cache evicts the least recently used entry when it runs out of space.
+A token bucket permits bursts and replenishes tokens over time.
+A leaky bucket drains at a constant rate.
+A fixed window counts requests over a set interval.
